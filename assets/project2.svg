@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 420" fill="none">
+  <defs>
+    <linearGradient id="project2Grad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ff8b5b" />
+      <stop offset="100%" stop-color="#ff5b9b" />
+    </linearGradient>
+  </defs>
+  <rect width="600" height="420" rx="40" fill="#081529" />
+  <rect x="46" y="46" width="508" height="84" rx="18" fill="rgba(255,255,255,0.08)" />
+  <rect x="74" y="70" width="180" height="24" rx="12" fill="url(#project2Grad)" />
+  <path d="M84 180h432v24H84z" fill="#102a4b" />
+  <path d="M84 222h312v24H84z" fill="#102a4b" />
+  <path d="M84 264h252v24H84z" fill="#102a4b" />
+  <rect x="92" y="318" width="108" height="76" rx="16" fill="#142f55" />
+  <rect x="220" y="318" width="108" height="46" rx="16" fill="#1b3a71" />
+  <rect x="348" y="318" width="108" height="98" rx="16" fill="#1e427b" />
+  <rect x="476" y="318" width="108" height="56" rx="16" fill="#193760" />
+</svg>

@@ -1,0 +1,470 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Professional frontend portfolio showcasing HTML5 and CSS3 skills for Shivani Gupta." />
+  <meta name="keywords" content="Frontend Developer, HTML5, CSS3, Portfolio, Shivani Gupta, Recruitment, Responsive Design" />
+  <meta name="theme-color" content="#0b1322" />
+  <title>Shivani Gupta | Frontend Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Page Loader animation with CSS-only fade out -->
+  <div id="page-loader" aria-hidden="true">
+    <div class="loader-ring"></div>
+    <p>Building a premium frontend showcase...</p>
+  </div>
+
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#home">Shivani Gupta Portfolio</a>
+      <nav class="main-nav" aria-label="Primary navigation">
+        <ul>
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#resume">Resume</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+      <a class="nav-cta" href="#contact">Hire Me</a>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="hero" id="home" aria-labelledby="hero-heading">
+      <div class="container hero-grid">
+        <article class="hero-copy">
+          <span class="eyebrow">Frontend Developer | UI Specialist</span>
+          <h1 id="hero-heading">I build modern, recruiter-ready web experiences with clean HTML and CSS.</h1>
+          <p>Specializing in responsive design, interactive UI components, and polished visual storytelling for placement interviews.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#projects">View Projects</a>
+            <a class="btn btn-ghost" href="#resume">Download Resume</a>
+          </div>
+          <div class="hero-list">
+            <div>
+              <strong>8+</strong>
+              <span>Projects completed</span>
+            </div>
+            <div>
+              <strong>95%</strong>
+              <span>HTML/CSS proficiency</span>
+            </div>
+            <div>
+              <strong>Mobile</strong>
+              <span>Responsive-first mindset</span>
+            </div>
+          </div>
+        </article>
+
+        <aside class="hero-media" aria-label="Portfolio introduction illustration">
+          <img src="assets/avatar.svg" alt="Illustration of frontend developer" />
+        </aside>
+      </div>
+    </section>
+
+    <section class="feature-strip">
+      <div class="container feature-grid">
+        <article>
+          <h3>Modern UI</h3>
+          <p>Using glassmorphism, gradients, shadows, and clean spacing for premium recruiter appeal.</p>
+        </article>
+        <article>
+          <h3>Performance</h3>
+          <p>Optimized HTML structure and reusable CSS for faster load and maintainable code.</p>
+        </article>
+        <article>
+          <h3>Accessibility</h3>
+          <p>Keyboard-friendly navigation, alt text, and semantic HTML for inclusive web delivery.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="about" id="about" aria-labelledby="about-heading">
+      <div class="container split-grid">
+        <div class="about-copy">
+          <span class="eyebrow">About Me</span>
+          <h2 id="about-heading">Professional frontend developer with strong visual and technical skills.</h2>
+          <p>Focused on building recruiter-friendly portfolios that highlight practical HTML5 and CSS3 expertise without relying on JavaScript frameworks.</p>
+          <ul class="about-list">
+            <li>Semantic markup and SEO-ready structure</li>
+            <li>Responsive design for mobile, tablet, and desktop</li>
+            <li>CSS Grid, Flexbox, transitions, and animations</li>
+            <li>Accessible forms, tables, media, and navigation</li>
+          </ul>
+          <div class="about-meta">
+            <div><strong>Education:</strong> B.Tech CSE, C. V. Raman Global University</div>
+            <div><strong>Location:</strong> India</div>
+          </div>
+          <div class="about-cta">
+            <a class="btn btn-secondary" href="#contact">Work Together</a>
+            <a class="btn btn-ghost" href="#skills">See Skills</a>
+          </div>
+        </div>
+
+        <div class="about-media">
+          <div class="media-card glass-card">
+            <h3>Featured media</h3>
+            <p>An embedded video and audio snippet demonstrate familiarity with native HTML5 media embedding.</p>
+            <video controls poster="assets/project1.svg">
+              <source src="https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4" type="video/mp4" />
+              Your browser does not support HTML5 video.
+            </video>
+            <audio controls>
+              <source src="https://www.w3schools.com/html/horse.mp3" type="audio/mpeg" />
+              Your browser does not support HTML5 audio.
+            </audio>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="skills" id="skills" aria-labelledby="skills-heading">
+      <div class="container section-heading">
+        <span class="eyebrow">Skills</span>
+        <h2 id="skills-heading">Full-stack skills and technical expertise</h2>
+        <p>Proven capabilities across programming, frontend, backend, data, and computer science fundamentals.</p>
+      </div>
+      <div class="container skills-grid">
+        <div class="skill-card glass-card">
+          <h3>Programming Languages</h3>
+          <ul>
+            <li>Java</li>
+            <li>Python</li>
+            <li>JavaScript</li>
+            <li>TypeScript</li>
+            <li>SQL</li>
+          </ul>
+          <div class="progress-bar" aria-label="Programming languages skill level 92%">
+            <span style="--progress:92%"></span>
+          </div>
+        </div>
+        <div class="skill-card glass-card">
+          <h3>Frontend Development</h3>
+          <ul>
+            <li>HTML5</li>
+            <li>CSS3</li>
+            <li>React.js</li>
+            <li>Bootstrap</li>
+            <li>Responsive Web Design</li>
+            <li>Flexbox & CSS Grid</li>
+          </ul>
+          <div class="progress-bar" aria-label="Frontend development skill level 90%">
+            <span style="--progress:90%"></span>
+          </div>
+        </div>
+        <div class="skill-card glass-card">
+          <h3>Backend & APIs</h3>
+          <ul>
+            <li>Node.js</li>
+            <li>Express.js</li>
+            <li>REST APIs</li>
+            <li>MongoDB</li>
+          </ul>
+          <div class="progress-bar" aria-label="Backend development skill level 88%">
+            <span style="--progress:88%"></span>
+          </div>
+        </div>
+        <div class="skill-card glass-card">
+          <h3>Data & Fundamentals</h3>
+          <ul>
+            <li>Data Structures & Algorithms</li>
+            <li>DBMS</li>
+            <li>Operating Systems</li>
+            <li>Computer Networks</li>
+            <li>OOPs</li>
+            <li>NumPy, Pandas, Scikit-learn</li>
+          </ul>
+          <div class="progress-bar" aria-label="Computer science fundamentals skill level 89%">
+            <span style="--progress:89%"></span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="feature-showcase" aria-labelledby="feature-showcase-heading">
+      <div class="container section-heading">
+        <span class="eyebrow">HTML & CSS Showcase</span>
+        <h2 id="feature-showcase-heading">A curated set of demonstrative frontend patterns</h2>
+      </div>
+      <div class="container cards-grid">
+        <article class="feature-card glass-card">
+          <h3>Semantic Layout</h3>
+          <p>Using header, nav, section, article, aside, and footer to structure content accessibly.</p>
+          <ul>
+            <li>Improved SEO</li>
+            <li>Better screen-reader support</li>
+            <li>Reusable sectioning</li>
+          </ul>
+        </article>
+        <article class="feature-card glass-card">
+          <h3>Responsive Grid</h3>
+          <p>Adaptive grid layout changes automatically across desktop, tablet, and mobile widths.</p>
+          <table>
+            <thead>
+              <tr><th>Breakpoint</th><th>Layout</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>&lt; 640px</td><td>Single column</td></tr>
+              <tr><td>641px - 1024px</td><td>Two columns</td></tr>
+              <tr><td>&gt; 1025px</td><td>Three columns</td></tr>
+            </tbody>
+          </table>
+        </article>
+        <article class="feature-card glass-card">
+          <h3>Interactive Details</h3>
+          <p>FAQ uses <code>details</code> and <code>summary</code> for CSS-driven disclosure panels.</p>
+          <details>
+            <summary>Why use CSS only?</summary>
+            <p>It demonstrates depth in native web platform capabilities for pure frontend recruitment builds.</p>
+          </details>
+        </article>
+      </div>
+    </section>
+
+    <section class="projects" id="projects" aria-labelledby="projects-heading">
+      <div class="container section-heading">
+        <span class="eyebrow">Projects</span>
+        <h2 id="projects-heading">Real portfolio pages and feature examples</h2>
+        <p>Showcasing reusable HTML and CSS components designed for polished placement interview review.</p>
+      </div>
+      <div class="container projects-grid">
+        <article class="project-card">
+          <img src="assets/project1.svg" alt="Portfolio dashboard project illustration" />
+          <div>
+            <h3>Recruiter Portfolio UI</h3>
+            <p>Modern dark theme landing page built with responsive CSS Grid and smooth hover states.</p>
+          </div>
+        </article>
+        <article class="project-card">
+          <img src="assets/project2.svg" alt="Analytics dashboard project illustration" />
+          <div>
+            <h3>Analytics Dashboard</h3>
+            <p>Dashboard layout with cards, metrics, tables, and a mobile-first grid arrangement.</p>
+          </div>
+        </article>
+        <article class="project-card">
+          <img src="assets/project3.svg" alt="Landing page project illustration" />
+          <div>
+            <h3>Service Landing Page</h3>
+            <p>Clean marketing page with CTA, testimonials, and CSS-only component animations.</p>
+          </div>
+        </article>
+      </div>
+
+      <div class="container gallery-grid" aria-label="CSS-only image gallery">
+        <figure>
+          <img src="assets/project1.svg" alt="Gallery card one" />
+          <figcaption>Hero design</figcaption>
+        </figure>
+        <figure>
+          <img src="assets/project2.svg" alt="Gallery card two" />
+          <figcaption>Responsive layout</figcaption>
+        </figure>
+        <figure>
+          <img src="assets/project3.svg" alt="Gallery card three" />
+          <figcaption>Interactive section</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="resume" id="resume" aria-labelledby="resume-heading">
+      <div class="container section-heading">
+        <span class="eyebrow">Resume</span>
+        <h2 id="resume-heading">Education, experience, and package details</h2>
+      </div>
+      <div class="container timeline-grid">
+        <article class="timeline-card glass-card">
+          <h3>Experience</h3>
+          <div class="timeline-item">
+            <span>2024 - Present</span>
+            <div>
+              <h4>Smart Coder Training Program — Smart Interviews</h4>
+              <p>Completed intensive training in Data Structures & Algorithms and Java programming, with regular contests and coding practice.</p>
+              <p>Achieved Global Rank 8291 out of 54,373 participants and earned Silver Certified recognition.</p>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <span>2023 - 2024</span>
+            <div>
+              <h4>Smart India Hackathon (SIH) Participant</h4>
+              <p>Worked collaboratively to build a real-world solution for the Punjab Government problem statement.</p>
+              <p>Cleared the internal college selection round and contributed to idea development, frontend implementation, and project presentation.</p>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <span>2022 - 2023</span>
+            <div>
+              <h4>Freelance UI Developer</h4>
+              <p>Delivered recruiter-focused portfolio microsites using semantic markup and modern CSS techniques.</p>
+            </div>
+          </div>
+        </article>
+        <article class="timeline-card glass-card">
+          <h3>Education</h3>
+          <div class="timeline-item">
+            <span>2023 - 2027</span>
+            <div>
+              <h4>B.Tech in Computer Science and Engineering</h4>
+              <p>C. V. Raman Global University — CGPA: 9.32</p>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <span>2020</span>
+            <div>
+              <h4>Web Design Certification</h4>
+              <p>Focused on HTML5 semantics, CSS layouts, and accessible forms.</p>
+            </div>
+          </div>
+        </article>
+      </div>
+      <div class="container pricing-grid">
+        <article class="pricing-card glass-card featured">
+          <h3>Starter</h3>
+          <p>Perfect for early-stage recruiters and entry-level web roles.</p>
+          <strong>₹9,999</strong>
+          <ul>
+            <li>Portfolio review</li>
+            <li>Resume HTML build</li>
+            <li>Responsive layout</li>
+          </ul>
+          <a class="btn btn-primary" href="#contact">Enquire</a>
+        </article>
+        <article class="pricing-card glass-card">
+          <h3>Professional</h3>
+          <p>Advanced portfolio with skill showcase, media embeds, and timeline sections.</p>
+          <strong>₹17,999</strong>
+          <ul>
+            <li>Full website template</li>
+            <li>Custom HTML/CSS sections</li>
+            <li>Recruiter-ready design</li>
+          </ul>
+          <a class="btn btn-secondary" href="#contact">Enquire</a>
+        </article>
+      </div>
+    </section>
+
+    <section class="services" aria-labelledby="services-heading">
+      <div class="container section-heading">
+        <span class="eyebrow">Services</span>
+        <h2 id="services-heading">What I can deliver for your team</h2>
+      </div>
+      <div class="container services-grid">
+        <article class="service-card">
+          <h3>Portfolio Builds</h3>
+          <p>Recruiter-friendly portfolio sites with strong visual hierarchy and HTML5 semantics.</p>
+        </article>
+        <article class="service-card">
+          <h3>UI Components</h3>
+          <p>Reusable card systems, forms, galleries, details, and responsive navigation.</p>
+        </article>
+        <article class="service-card">
+          <h3>Website Refresh</h3>
+          <p>Modernizing legacy markup and CSS into polished, accessible layouts.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="testimonials" aria-labelledby="testimonials-heading">
+      <div class="container section-heading">
+        <span class="eyebrow">Testimonials</span>
+        <h2 id="testimonials-heading">What peers say about the work</h2>
+      </div>
+      <div class="container quotes-grid">
+        <blockquote class="quote-card glass-card">
+          <p>"The portfolio website looks polished and recruiter-ready. The transitions and structure are impressive."</p>
+          <footer>— Priya R., Hiring Lead</footer>
+        </blockquote>
+        <blockquote class="quote-card glass-card">
+          <p>"The responsive design and accessibility considerations make the project stand out."</p>
+          <footer>— Rohit S., UI Designer</footer>
+        </blockquote>
+      </div>
+    </section>
+
+    <section class="faq" aria-labelledby="faq-heading">
+      <div class="container section-heading">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faq-heading">Frequently asked questions</h2>
+      </div>
+      <div class="container faq-grid">
+        <details>
+          <summary>How is the portfolio optimized for recruiters?</summary>
+          <p>The layout is clean, structured, and highlights skills, experience, and projects with polished sections and accessible navigation.</p>
+        </details>
+        <details>
+          <summary>Can this design be reused for other applications?</summary>
+          <p>Yes. The CSS uses reusable variables, modular components, and semantic markup suitable for multiple frontend projects.</p>
+        </details>
+        <details>
+          <summary>Is JavaScript required to run this site?</summary>
+          <p>No. The page is fully functional with pure HTML5 and CSS3, demonstrating strong platform fundamentals.</p>
+        </details>
+      </div>
+    </section>
+
+    <section class="contact" id="contact" aria-labelledby="contact-heading">
+      <div class="container section-heading">
+        <span class="eyebrow">Contact</span>
+        <h2 id="contact-heading">Ready to discuss your next frontend opportunity?</h2>
+      </div>
+      <div class="container contact-grid">
+        <form class="contact-form glass-card" action="#" method="post" novalidate>
+          <label for="name">Full name</label>
+          <input id="name" name="name" type="text" placeholder="Your name" required />
+
+          <label for="email">Email address</label>
+          <input id="email" name="email" type="email" placeholder="you@example.com" required />
+
+          <label for="role">Desired role</label>
+          <select id="role" name="role" required>
+            <option value="">Select role</option>
+            <option value="frontend">Frontend Developer</option>
+            <option value="uiux">UI/UX Developer</option>
+            <option value="intern">Internship</option>
+          </select>
+
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="5" placeholder="Tell me about your project or opportunity." required></textarea>
+
+          <div class="form-actions">
+            <button class="btn btn-primary" type="submit">Send Message</button>
+            <button class="btn btn-ghost" type="reset">Clear</button>
+          </div>
+        </form>
+
+        <aside class="contact-info glass-card">
+          <h3>Let's connect</h3>
+          <p>Reach out for portfolio consultations, interview-ready builds, or UI refresh projects.</p>
+          <div class="contact-meta">
+            <p><strong>Name:</strong> Shivani Gupta</p>
+            <p><strong>Email:</strong> <a href="mailto:94shivani004@gmail.com">94shivani004@gmail.com</a></p>
+            <p><strong>Phone:</strong> +91 90602 03235</p>
+            <p><strong>LinkedIn:</strong> <a href="https://www.linkedin.com" target="_blank" rel="noopener noreferrer">linkedin.com/in/shivani-gupta</a></p>
+          </div>
+          <div class="map-card">
+            <iframe title="Office location" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d315107.54367882525!2d-122.50764093450593!3d37.75767964855871!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x808f7e2b4c0cb763%3A0x479f3c23f7c14d7f!2sSan+Francisco%2C+CA!5e0!3m2!1sen!2sin!4v1679399254842!5m2!1sen!2sin" loading="lazy"></iframe>
+          </div>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <p>&copy; 2026 Shivani Gupta. All rights reserved. Designed with HTML5 & CSS3.</p>
+      <div class="social-links" aria-label="Social media links">
+        <a href="https://www.linkedin.com" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="https://www.github.com" target="_blank" rel="noopener noreferrer">GitHub</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
